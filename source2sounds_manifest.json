@@ -1,0 +1,40 @@
+{
+  "cli": "Source2Viewer-CLI",
+  "collision_policy": "suffix",
+  "game": {
+    "description": "Artifact Sound Files",
+    "install_names": [
+      "Artifact"
+    ],
+    "slug": "artifact",
+    "title": "Artifact"
+  },
+  "generated_at": "2026-06-14T01:22:51.291880+00:00",
+  "include_maps": true,
+  "install": {
+    "directory": "Artifact",
+    "steam_common_folder": "<local Steam common folder>"
+  },
+  "primary_only": true,
+  "totals": {
+    "collisions": 0,
+    "duplicates": 0,
+    "written": 11946
+  },
+  "vpks": [
+    {
+      "collisions": 0,
+      "duplicates": 0,
+      "path": "game/core/pak01_dir.vpk",
+      "returncode": 0,
+      "written": 29
+    },
+    {
+      "collisions": 0,
+      "duplicates": 0,
+      "path": "game/dcg/pak01_dir.vpk",
+      "returncode": 0,
+      "written": 11917
+    }
+  ]
+}
